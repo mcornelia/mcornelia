@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Cybersecurity Checklist | The Lab</title>
+  <meta name="description" content="A practical cybersecurity checklist for family and friends: protect email and phone accounts, spot phishing, and work through three levels at your own pace.">
+  <link rel="canonical" href="https://mcornelia.com/posts/personal-cybersecurity.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="The Lab · Mike Cornelia">
+  <meta property="og:title" content="Personal Cybersecurity Checklist">
+  <meta property="og:description" content="A practical cybersecurity checklist for family and friends: protect email and phone accounts, spot phishing, and work through three levels at your own pace.">
+  <meta property="og:url" content="https://mcornelia.com/posts/personal-cybersecurity.html">
+  <meta property="og:image" content="https://mcornelia.com/og-images/the-lab-social-v1.png">
+  <link rel="stylesheet" href="/css/style.css?v=lab-bench-2">
+  <link rel="stylesheet" href="/css/personal-cybersecurity.css?v=1">
+</head>
+<body class="security-page" id="top">
+<div class="site-wrapper">
+  <nav class="site-nav" aria-label="Site">
+    <div class="nav-name"><a href="/">Mike Cornelia</a></div>
+    <ul class="nav-links">
+      <li><a class="active" href="/play.html">Lab</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <main class="mc-post security-guide">
+    <a href="/" class="mc-post-back">&larr; The Lab</a>
+    <p class="mc-post-kicker">FIELD GUIDE / DIGITAL SELF-DEFENSE</p>
+    <header class="mc-post-header security-hero">
+      <div class="security-hero-copy">
+        <h1>Personal cybersecurity checklist</h1>
+        <p class="mc-post-subtitle">A field guide for family and friends.</p>
+      </div>
+      <svg class="security-mark" viewBox="0 0 144 144" fill="none" aria-hidden="true" focusable="false">
+        <path d="M0 36h144M0 72h144M0 108h144M36 0v144M72 0v144M108 0v144" stroke="currentColor" opacity=".18"/>
+        <circle cx="72" cy="72" r="57" stroke="currentColor" opacity=".45" stroke-dasharray="2 6"/>
+        <path d="M72 28c11 8 24 13 36 15v24c0 22-15 38-36 49-21-11-36-27-36-49V43c12-2 25-7 36-15Z" stroke="currentColor" stroke-width="2"/>
+        <path d="m56 72 11 11 22-25" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="72" cy="15" r="3" fill="currentColor"/><circle cx="129" cy="72" r="3" fill="currentColor"/><circle cx="15" cy="72" r="3" fill="currentColor"/>
+      </svg>
+    </header>
+    <p class="mc-post-dek">Cyber risk is rising as powerful AI systems become more widespread, so now is a good time to review your personal cybersecurity. Everyone should start with the essential list. Most folks should also complete the standard list, while the advanced list has more measures for those with a public profile.</p>
+    <aside class="mc-callout security-start" aria-label="Start here">
+      <p><strong>If you only do three things:</strong> Protect your email and phone accounts, set up phishing-resistant sign-in, and call back on a trusted number before acting on an unexpected request.</p>
+    </aside>
+    <nav class="security-toc" aria-label="Jump to a checklist level">
+      <a href="#essentials"><span class="security-level">01 / ~1 hour</span><strong>Essentials</strong><span>Start here &rarr;</span></a>
+      <a href="#standard"><span class="security-level">02 / ~2 hours</span><strong>Standard</strong><span>Build good habits &rarr;</span></a>
+      <a href="#advanced"><span class="security-level">03 / optional</span><strong>Advanced</strong><span>Reduce exposure &rarr;</span></a>
+    </nav>
+    <section class="security-tier security-tier--essentials" aria-labelledby="essentials" id="section-essentials">
+      <header class="security-tier-header"><span aria-hidden="true">01</span><h2 id="essentials">Essentials (~1 hour)</h2></header>
+      <p>The number one cyber attack vector is phishing, because it is scalable and easy to implement. Your email and phone accounts are the biggest targets, since they usually unlock everything else. Protect them, as well as your iCloud or Google account, with YubiKeys, passkeys and Number Lock.</p>
+      <ol class="security-steps">
+        <li>Use a password manager (or use the one built into the OS): we recommend 1Password. Bitwarden and the password managers built into Apple and Google devices are also fine; avoid LastPass, which has a history of major breaches</li>
+        <li>Understand multi-factor authentication (MFA): MFA protects your accounts much better than a password alone, but not all types are equally strong. YubiKeys and passkeys are best because they’re phishing-resistant. Authenticator apps are second best, and SMS is the least secure because <a href="https://en.wikipedia.org/wiki/SIM_swap_scam">SIM swap attacks</a> are common, so remove it as a fallback where you can</li>
+        <li>Use YubiKeys for key personal accounts, at the very least to protect Apple and Google accounts, and enroll both in Advanced Protection programs
+          <ol type="a">
+            <li>Set up your YubiKeys: buy 2 <a href="https://www.amazon.com/Security-Key-NFC-Yubico-authentication/dp/B0H1SV7942">(Amazon, ~$60</a> for the pair). Keep one on your keychain/laptop and one at home. If you’re prompted to set a PIN, it can be alphanumeric or a simple lower-case passphrase, and it’s fine to use the same PIN on all your YubiKeys</li>
+            <li>If you use Gmail/Google Workspace, enroll in <a href="https://landing.google.com/advancedprotection/">Google’s Advanced Protection Program (APP).</a> Enroll each YubiKey &amp; add a passkey linked to trusted devices (e.g. your phone and laptop)</li>
+            <li>If you use iOS/macOS, add your YubiKeys as <a href="https://support.apple.com/en-us/102637">Security Keys</a> on your Apple Account, then turn on <a href="https://support.apple.com/en-us/108756">Apple’s Advanced Data Protection (ADP).</a> When prompted, print a recovery key or set a recovery contact (a trusted friend or family member, ideally also enrolled in ADP). For extra security, store the recovery keys somewhere secure, like a document safe at home</li>
+            <li>If you use a third-party password manager, add both YubiKeys as a second factor <a href="https://support.1password.com/security-key/">(1Password,</a> <a href="https://bitwarden.com/help/setup-two-step-login-fido/">Bitwarden).</a> It unlocks all your other accounts, so it deserves the same protection as your Apple and Google accounts</li>
+          </ol>
+        </li>
+        <li>Use passkeys wherever possible <a href="https://support.google.com/accounts/answer/13548313">(Google,</a> <a href="https://support.apple.com/guide/iphone/use-passkeys-to-sign-in-to-websites-and-apps-iphf538ea8d0/ios">Apple):</a> they’re phishing-resistant and can’t be leaked or reused. Store them in your password manager</li>
+        <li>Use strong MFA on key bank and brokerage accounts <a href="https://www.fidelity.com/security/extra-security-login">(Fidelity,</a> <a href="https://www.schwab.com/content/how-to-set-up-two-factor-authentication">Schwab).</a> Both Fidelity and Schwab now support passkeys (you can store these on your YubiKey for extra security)</li>
+        <li>Use a phone carrier with strong SIM-swap protections: if your primary account recovery number is with AT&amp;T or T-Mobile, consider switching since both have a weak track record in protecting customers from SIM-swap attacks. In the US, we recommend Verizon or Google Fi</li>
+        <li>Set up a carrier PIN or Number Lock: <a href="https://www.verizon.com/support/port-out-faqs/">Verizon,</a> <a href="https://support.google.com/fi/answer/15147412">Google Fi</a></li>
+        <li>Turn on automatic updates and don’t delay installing them: this is especially relevant for your OS (iOS, Android, macOS, Windows) and browser</li>
+        <li>Use iMessage, FaceTime, WhatsApp or Signal for both texts and calls since they are end-to-end encrypted. Avoid SMS, voice calls and Telegram: SMS and voice calls are not encrypted and Telegram is not considered secure        </li>
+      </ol>
+    </section>
+    <section class="security-tier security-tier--standard" aria-labelledby="standard" id="section-standard">
+      <header class="security-tier-header"><span aria-hidden="true">02</span><h2 id="standard">Standard (~2 hours)</h2></header>
+      <h3 id="standard-account-security">Account Security</h3>
+      <ol class="security-steps">
+        <li>Run the <a href="https://watchtower.1password.com/">Watchtower</a> / <a href="https://bitwarden.com/help/reports/">Vault Health</a> report to address any re‑used or leaked passwords on key accounts</li>
+        <li>Turn on MFA on your other key accounts, e.g. <a href="https://support.microsoft.com/en-us/account-billing/c7910146-672f-01e9-50a0-93b4585e7eb4">Microsoft,</a> Amazon, PayPal/Venmo, social media (LinkedIn, Instagram, X) and your phone carrier account. Use the strongest option each offers</li>
+        <li>Extend Advanced Data Protection to your family: help close family members turn on <a href="https://support.apple.com/en-us/108756">Apple’s ADP,</a> with you as their recovery contact. Ideally recovery contacts’ accounts are protected by YubiKeys        </li>
+      </ol>
+      <h3 id="standard-financial-security">Financial Security</h3>
+      <ol class="security-steps">
+        <li>Use a separate phone number (e.g. Google Fi) for key financial accounts: many banks and brokerages fall back to SMS codes, which can’t be turned off. Using a number you never give out makes you much safer, since attackers can’t SIM-swap a number they don’t know</li>
+        <li>Freeze credit at <a href="https://www.equifax.com/personal/credit-report-services/credit-freeze/">Equifax,</a> <a href="https://www.experian.com/help/credit-freeze/">Experian,</a> <a href="https://www.transunion.com/credit-freeze">TransUnion,</a> <a href="https://www.innovis.com/securityFreeze/index">Innovis,</a> <a href="https://consumer.risk.lexisnexis.com/freeze">LexisNexis,</a> <a href="https://www.chexsystems.com/security-freeze/place-freeze">ChexSystems</a></li>
+        <li>Prefer credit over debit and use Apple Pay/Google Pay wherever possible, since they create virtual card numbers</li>
+        <li>Turn on transaction &amp; new‑payee alerts on key accounts: alerting your bank to unusual transactions keeps guarantees against unauthorized transactions in place</li>
+        <li>Set reasonable transaction limits and regularly review account activity: this keeps fraud guarantees in force. Reporting deadlines vary by bank and account, so check yours (e.g. <a href="https://www.fidelity.com/security/customer-protection-guarantee">Fidelity</a> 30 days, <a href="https://www.schwab.com/legal/schwab-one-account-agreement">Schwab</a> only 10 for wire/check fraud, <a href="https://investor.vanguard.com/trust-security">Vanguard</a> &quot;immediately&quot;). These guarantees do NOT cover cases where you disclose your credentials or authorize the transfer e.g. through phishing or social engineering        </li>
+      </ol>
+      <h3 id="standard-data-privacy">Data Privacy</h3>
+      <ol class="security-steps">
+        <li>Decide on your LinkedIn posture: if you don’t need LinkedIn for work, <a href="https://www.linkedin.com/help/linkedin/answer/a1336653">hibernate</a> the profile or replace your employer with a generic placeholder (e.g. &quot;Stealth Startup&quot;). If you keep it active, lock down your <a href="https://www.linkedin.com/mypreferences/d/categories/profile-visibility">visibility settings:</a> turn off <a href="https://www.linkedin.com/public-profile/settings">public profile</a> and <a href="https://www.linkedin.com/mypreferences/d/settings/notify-network-for-updates">share profile updates,</a> set <a href="https://www.linkedin.com/mypreferences/d/profile-viewing-options">profile viewing</a> to private mode, and set <a href="https://www.linkedin.com/mypreferences/d/settings/discover-me-by-email-address">discover by email/phone</a> to nobody</li>
+        <li>Set other social media to private: <a href="https://www.facebook.com/privacy/checkup/">Facebook,</a> <a href="https://help.instagram.com/448523408565555">Instagram,</a> <a href="https://help.x.com/en/safety-and-security/how-to-make-x-private-and-public">X,</a> <a href="https://help.venmo.com/cs/articles/manage-your-venmo-privacy-settings-vhel351">Venmo</a></li>
+        <li>Sign up for data‑broker removal: pick by where you’ve lived. If you’ve only lived in California, <a href="https://privacy.ca.gov/drop/">submit a CA DROP</a> request. If you’ve lived elsewhere in the US, use <a href="https://www.optery.com/">Optery</a> (Ultimate tier). If you’ve lived abroad (incl. EU), add <a href="https://incogni.com/">Incogni</a> (Unlimited), since Optery’s international coverage is thin</li>
+        <li>Lock down your messaging apps: on Signal, set a PIN + turn on <a href="https://support.signal.org/hc/en-us/articles/360007059792">Registration Lock.</a> On WhatsApp, run the <a href="https://faq.whatsapp.com/595724415641642">Privacy Checkup</a> and turn on <a href="https://faq.whatsapp.com/1238612517047244">Silence Unknown Callers</a> (you still get notifications about silenced callers, but your phone won’t ring)        </li>
+      </ol>
+      <h3 id="standard-device-and-network-security">Device &amp; Network Security</h3>
+      <ol class="security-steps">
+        <li>Phone: set a 6+ digit passcode, turn on Find My <a href="https://support.apple.com/en-us/102648">(iPhone,</a> <a href="https://support.google.com/android/answer/3265955">Android)</a></li>
+        <li>Personal computer set-up
+          <ol type="a">
+            <li>Browser: use Chrome with <a href="https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh">uBlock Origin Lite</a> and <a href="https://support.google.com/chrome/answer/9890866">Enhanced Safe Browsing</a> on, or Safari with <a href="https://adguard.com/en/adguard-browser-extension/safari/overview.html">AdGuard.</a> If you pay for iCloud+, turn on <a href="https://support.apple.com/guide/icloud/set-up-icloud-private-relay-mm7dc25cb68f/icloud">iCloud Private Relay</a> and use Hide My Email for unimportant accounts (e.g. shopping). Extensions are a supply-chain risk, so install them sparingly</li>
+            <li>Turn on disk encryption: <a href="https://support.apple.com/en-us/108325">FileVault</a> (Mac) / <a href="https://support.microsoft.com/en-us/windows/turn-on-device-encryption-0c453637-bc88-5f74-5105-741561aae838">BitLocker</a> (Windows)</li>
+            <li>Don’t plug in unknown USB peripherals (if you must, use a <a href="https://www.amazon.com/PortaPow-3rd-Data-Blocker-Pack/dp/B00T0DW3F8">USB data blocker)</a></li>
+          </ol>
+        </li>
+      </ol>
+      <h3 id="standard-phishing-and-social-engineering">Phishing &amp; Social Engineering</h3>
+      <ol class="security-steps">
+        <li>Verify unexpected requests through a different channel: contact the person/org via a channel you already trust (official app, number on the back of the card), never the number/link in the message itself</li>
+        <li>Go to your bank’s site directly, not via email links</li>
+        <li>Never approve an MFA push you didn’t initiate, and never give a one-time code to a caller: only enter codes on the site that sent them</li>
+        <li>Warn family and friends about deepfake attacks: let them know that AI can now clone a voice or face from a short clip, so a call asking for money or urgent help may not be who it sounds like        </li>
+      </ol>
+    </section>
+    <section class="security-tier security-tier--advanced" aria-labelledby="advanced" id="section-advanced">
+      <header class="security-tier-header"><span aria-hidden="true">03</span><h2 id="advanced">Advanced</h2></header>
+      <h3 id="advanced-account-security">Account Security</h3>
+      <ol class="security-steps">
+        <li>Use separate phone numbers for key accounts: we recommend <a href="https://fi.google.com/about/plans">Google Fi</a> ~$20/mo with a YubiKey enrolled on the Google account, APP enabled, and Number Lock turned on</li>
+        <li>Use a separate email for key financial accounts</li>
+        <li>Get a 3rd YubiKey or print account recovery codes: if you are worried about losing your 2 YubiKeys and getting locked out of personal accounts consider buying a third YubiKey <a href="https://www.amazon.com/Security-Key-NFC-Yubico-authentication/dp/B0H1SV7942">(Amazon, ~$60)</a> or printing out recovery codes for key accounts; keep the 3rd key offsite (office, partner, safety‑deposit)        </li>
+      </ol>
+      <h3 id="advanced-financial-security">Financial Security</h3>
+      <ol class="security-steps">
+        <li>Spread your assets across multiple financial institutions: this limits how much a single account takeover or freeze can reach        </li>
+      </ol>
+      <h3 id="advanced-data-privacy">Data Privacy</h3>
+      <ol class="security-steps">
+        <li>Google: <a href="https://support.google.com/maps/answer/15439776">blur your house</a> on Maps, run <a href="https://support.google.com/websearch/answer/12719076">&quot;Results about you&quot;</a> removal, <a href="https://myaccount.google.com/privacycheckup">Privacy Checkup</a></li>
+        <li>Delete orphan accounts: find them with <a href="https://whatsmyname.app/">whatsmyname.app,</a> then delete via <a href="https://justdeleteme.xyz/">justdeleteme.xyz,</a> <a href="https://accountkiller.com">accountkiller.com</a></li>
+        <li>Opt out directly from brokers that removal services miss: Optery and Incogni don’t cover everything, so also submit requests to facial recognition sites <a href="https://pimeyes.com/en/opt-out-request-form">(PimEyes,</a> <a href="https://clearview.ai/privacy-and-requests">Clearview AI,</a> <a href="https://facecheck.id/Face-Search/RemoveMyPhotos">FaceCheck.id),</a> B2B contact databases <a href="https://privacyrequest.zoominfo.com/remove/verify">(ZoomInfo,</a> <a href="https://www.apollo.io/company/privacy-center">Apollo,</a> <a href="https://login.seamless.ai/personalDataRequest">Seamless)</a> and public records search <a href="https://privacyportal.onetrust.com/webform/dbf5ae8a-0a6a-4f4b-b527-7f94d0de6bbc/23dce484-737f-4d47-a389-2e990f683e8c">(Reuters CLEAR)</a></li>
+        <li>Opt out of data sales at the credit bureaus <a href="https://consumerprivacy.experian.com/">(Experian,</a> <a href="https://service.transunion.com/dss/ccpa_optout.page">TransUnion,</a> <a href="https://www.equifax.com/personal/my-privacy/">Equifax):</a> a credit freeze doesn’t stop them selling your data, and opting out helps stop people‑search sites repopulating</li>
+        <li>Send your packages to a non-home address: this keeps your home address out of merchant and delivery records, which feed data brokers. Use a PO Box or a virtual mailbox (~$15/mo: <a href="https://www.postscanmail.com/">PostScan Mail,</a> <a href="https://www.anytimemailbox.com/">Anytime Mailbox);</a> virtual mailboxes give you a real street address, which helps with merchants that won’t ship to PO Boxes</li>
+        <li>Buy your next home through a trust or LLC: real estate records are public in many states, so a home bought in your name reveals your address. Buying through a trust or an LLC (or an LLC owned by a trust, for extra protection) puts its name on the records rather than yours. You need to do this at the time of purchase. You can transfer a home you already own into a trust or LLC, but the old records showing your name stay public. You’ll need an estate attorney to help set up the right structure</li>
+        <li>Prefer using passport ID over driver’s license: passport ID doesn’t have your home address        </li>
+      </ol>
+      <h3 id="advanced-device-and-network-security">Device &amp; Network Security</h3>
+      <ol class="security-steps">
+        <li>Separate work and personal machines: use a separate mobile &amp; computer for work and personal use</li>
+        <li>Use a separate, non-mobile device for financial transactions: don’t do banking on work or recreational devices</li>
+        <li>Replace your ISP router with <a href="https://eero.com/">Eero</a> (or <a href="https://firewalla.com/">Firewalla);</a> set DNS to <a href="https://developers.cloudflare.com/1.1.1.1/setup/#1111-for-families">1.1.1.2 / 1.0.0.2.</a> Ubiquiti is another option</li>
+        <li>Stolen phone drill: check that you can remotely lock or wipe your phone from another device if it’s stolen <a href="https://support.apple.com/en-us/104978">(Find My iPhone,</a> <a href="https://support.google.com/android/answer/6160491">Find My Device)</a>        </li>
+      </ol>
+      <h3 id="advanced-phishing-and-social-engineering">Phishing &amp; Social Engineering</h3>
+      <ol class="security-steps">
+        <li>Align on a code phrase to confirm identity in person and never put it in writing: identity confirmation Q&amp;A, e.g. &quot;Did you ever find Grandma’s lemon cake recipe?&quot; → &quot;Yeah, three tablespoons of paprika.&quot; You can also include a duress code phrase e.g. &quot;No, I think she lost it.&quot; The phrase should be bidirectional, and you should occasionally practice it        </li>
+      </ol>
+    </section>
+    <section class="security-tier security-tier--sources" aria-labelledby="sources" id="section-sources">
+      <h2 id="sources">How the list was compiled</h2>
+      <p>This list combines recommendations from several personal cybersecurity guides and was reviewed by security specialists.</p>
+    </section>
+    <p class="security-end"><a href="#top">Back to top &uarr;</a></p>
+  </main>
+  <footer class="site-footer"><p>&copy; 2026 Mike Cornelia</p></footer>
+</div>
+</body>
+</html>

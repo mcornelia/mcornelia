@@ -1,0 +1,111 @@
+/* Personal cybersecurity field guide; uses the Lab's existing theme tokens. */
+.security-guide { --security-tier: var(--accent-cyan); overflow-wrap: anywhere; }
+.security-guide .security-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 7rem;
+  align-items: center;
+  gap: 1rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: radial-gradient(ellipse at 95% 10%, rgba(0,217,255,.12), transparent 55%), var(--bg-solid);
+  margin-bottom: 1.25rem;
+}
+.security-guide .security-hero h1 {
+  font-size: clamp(1.85rem, 5.8vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.security-guide .security-hero .mc-post-subtitle { margin-bottom: 0; }
+.security-guide .security-mark { display: block; width: 100%; color: var(--accent-cyan); }
+.security-guide .security-start p { margin: 0; }
+.security-guide .security-toc {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 1.5rem 0 2rem;
+}
+.security-guide .security-toc a {
+  display: flex;
+  flex-direction: column;
+  gap: .28rem;
+  min-width: 0;
+  padding: .9rem .8rem;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: var(--bg-solid);
+  text-decoration: none;
+  font-size: .82rem;
+}
+.security-guide .security-toc a:hover,
+.security-guide .security-toc a:focus-visible { border-color: var(--accent-cyan); }
+.security-guide .security-toc a:focus-visible,
+.security-guide a:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 3px; }
+.security-guide .security-toc strong { font-size: 1rem; color: var(--text-bright); }
+.security-guide .security-level {
+  color: var(--text-muted);
+  font: .68rem var(--font-mono);
+  text-transform: uppercase;
+}
+.security-guide .security-tier--standard { --security-tier: var(--accent-violet); }
+.security-guide .security-tier--advanced { --security-tier: var(--accent-amber); }
+.security-guide .security-tier {
+  margin-top: 2rem;
+  padding: clamp(.875rem, 4vw, 1.65rem);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-panel);
+}
+.security-guide .security-tier-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .55rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: .75rem;
+  margin-bottom: 1rem;
+}
+.security-guide .security-tier-header span {
+  color: var(--security-tier);
+  font: 700 .78rem var(--font-mono);
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  padding: .2rem .35rem;
+}
+.security-guide .security-tier h2 { margin: 0; color: var(--security-tier); scroll-margin-top: 1rem; }
+.security-guide .security-tier h3 { color: var(--text-bright); margin: 1.4rem 0 .6rem; font-size: 1.05rem; }
+.security-guide .security-steps,
+.security-guide .security-steps ol { margin: .65rem 0 0; padding-left: 1.6rem; }
+.security-guide .security-steps li { margin: 0 0 .75rem; padding-left: .22rem; }
+.security-guide .security-steps li::marker { color: var(--security-tier); font-family: var(--font-mono); font-weight: 600; }
+.security-guide .security-steps a { text-decoration: underline; text-underline-offset: .18em; }
+.security-guide .security-tier--sources p { margin: .7rem 0 0; }
+.security-guide .security-end { text-align: right; margin: 1.5rem 0; font: .85rem var(--font-mono); }
+@media (max-width: 520px) {
+  .security-guide .security-hero { position: relative; grid-template-columns: minmax(0, 1fr); }
+  .security-guide .security-hero h1 { font-size: clamp(1.45rem, 7.15vw, 1.95rem); overflow-wrap: normal; }
+  .security-guide .security-mark { position: absolute; right: .75rem; top: .55rem; width: 2.45rem; opacity: .72; }
+  .security-guide .security-toc { grid-template-columns: 1fr; }
+  .security-guide .security-toc a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: baseline; }
+  .security-guide .security-toc strong { grid-column: 1; grid-row: 2; }
+  .security-guide .security-toc a > :last-child { grid-column: 2; grid-row: 2; }
+}
+@media print {
+  body.security-page { color: #111; background: #fff; overflow: visible; }
+  .security-page::before, .security-page::after,
+  .security-page .site-nav, .security-page .site-footer,
+  .security-guide .mc-post-back, .security-guide .security-mark,
+  .security-guide .security-toc, .security-guide .security-end { display: none; }
+  .security-guide .security-hero, .security-guide .security-tier, .security-guide .security-start {
+    display: block; background: #fff; border: 1px solid #bbb; box-shadow: none; break-inside: auto;
+  }
+  .security-guide .security-hero h1, .security-guide .security-tier h2, .security-guide .security-tier h3,
+  .security-guide .security-steps li::marker, .security-guide .security-tier-header span,
+  .security-guide .mc-post-subtitle, .security-guide .mc-post-kicker { color: #111; }
+  .security-guide a { color: #174772; text-decoration: underline; }
+  .security-guide h2, .security-guide h3 { break-after: avoid; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(.security-page) { scroll-behavior: auto; }
+}
