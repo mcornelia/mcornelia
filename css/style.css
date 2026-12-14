@@ -775,6 +775,44 @@ blockquote {
   border-color: var(--accent-green);
 }
 
+/* Homepage field-guide feature */
+.mc-home .mc-feature-guide {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem 1.2rem;
+  margin: -0.7rem 0 2rem;
+  padding: 0.95rem 1rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-inline-start: 3px solid var(--accent-cyan);
+  border-radius: 0.35rem;
+}
+
+.mc-home .mc-feature-guide h2 {
+  color: var(--text-bright);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.mc-home .mc-feature-guide p {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.mc-home .mc-feature-guide a {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.mc-home .mc-feature-guide a:focus-visible {
+  outline: 2px solid var(--accent-cyan);
+  outline-offset: 4px;
+}
+
 .mc-home .mc-section {
   margin-bottom: 2rem;
 }
